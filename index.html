@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ishan Gambhir | AI &amp; ML Student and Full-Stack Developer</title>
+<meta name="claude:search" content="Personal portfolio of Ishan Gambhir, a B.Tech AI and ML student at Manav Rachna University. Browse projects, skills, experience and contact links. Dark navy developer portfolio with blue and cyan accents.">
+<meta name="description" content="Portfolio of Ishan Gambhir, AI & Machine Learning student at Manav Rachna University. Projects in computer vision, full-stack development and cryptography.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta property="og:title" content="Ishan Gambhir | AI & ML Student">
+<meta property="og:description" content="Building intelligent solutions through AI, Machine Learning and Software Development.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#060b1a;--bg2:#0b1226;--card:#0f1930;--line:#1d2b4d;--tx:#e8eefc;--mu:#93a3c7;--blue:#3b82f6;--cyan:#22d3ee;--pur:#8b5cf6;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.65 Manrope,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.15;margin:0}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+section{padding:92px 0}
+section:nth-of-type(even){background:var(--bg2)}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:12px}
+.sub{color:var(--mu);max-width:60ch;margin:0 0 40px}
+.grad{background:linear-gradient(90deg,var(--blue),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;padding-top:env(safe-area-inset-top,0px);background:rgba(6,11,26,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font:700 18px Sora,sans-serif}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:14px;color:var(--mu)}
+nav ul a:hover{color:var(--cyan)}
+.menu{display:none;background:none;border:1px solid var(--line);color:var(--tx);border-radius:8px;padding:8px 12px;font:inherit}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:10px;font-weight:600;border:1px solid var(--line);cursor:pointer;font-family:inherit;font-size:15px;color:var(--tx);background:transparent;transition:transform .2s,border-color .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--cyan)}
+.btn.pri{background:linear-gradient(90deg,var(--blue),var(--pur));border-color:transparent;box-shadow:0 8px 28px -8px var(--blue)}
+.btn.sm{padding:8px 14px;font-size:13px}
+.ico{display:inline-flex;width:44px;height:44px;border:1px solid var(--line);border-radius:10px;align-items:center;justify-content:center;transition:.2s}
+.ico:hover{border-color:var(--cyan);color:var(--cyan)}
+.ico svg{width:20px;height:20px;fill:currentColor}
+#hero{padding:140px 0 100px;position:relative;overflow:hidden;background:radial-gradient(60% 50% at 80% 20%,rgba(139,92,246,.22),transparent),radial-gradient(50% 50% at 10% 90%,rgba(34,211,238,.12),transparent),var(--bg)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+h1{font-size:clamp(38px,6vw,64px);letter-spacing:-.02em;margin-bottom:18px}
+.lead{font:600 clamp(18px,2.2vw,22px)/1.45 Sora,sans-serif;color:#c7d5f5;margin:0 0 16px}
+.hero p{color:var(--mu);max-width:56ch}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;align-items:center}
+.code{background:rgba(15,25,48,.8);border:1px solid var(--line);border-radius:16px;padding:18px 20px;font:13px/1.8 ui-monospace,Menlo,Consolas,monospace;box-shadow:0 30px 80px -30px rgba(59,130,246,.5);position:relative}
+.code i{font-style:normal;color:var(--mu)}.code b{font-weight:400;color:var(--cyan)}.code u{text-decoration:none;color:#c4b5fd}
+.dots span{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--line);margin-right:6px}
+#net{width:100%;height:auto;display:block;margin-bottom:12px}
+.pulse{animation:pl 3s ease-in-out infinite}
+@keyframes pl{50%{opacity:.35}}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{font-size:16px;margin-bottom:6px}
+.card p{margin:0;color:var(--mu);font-size:15px}
+.about{display:grid;grid-template-columns:1.2fr 1fr;gap:40px}
+.about .cards{grid-template-columns:1fr 1fr}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tag{font-size:13px;padding:5px 11px;border-radius:999px;background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.3);color:#bcd3ff}
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column;transition:transform .25s,border-color .25s,box-shadow .25s}
+.pc:hover{transform:translateY(-4px);border-color:var(--blue);box-shadow:0 20px 50px -25px var(--blue)}
+.pc.feat{grid-column:1/-1;background:linear-gradient(135deg,#101d3a,#15133a)}
+.cat{font-size:13px;color:var(--cyan);margin-bottom:6px}
+.st{align-self:flex-start;font-size:12px;padding:3px 10px;border-radius:999px;border:1px solid var(--pur);color:#d6c9ff;margin:0 0 14px}
+.pc h3{font-size:22px;margin-bottom:10px}
+.pc>p{color:var(--mu);margin:0 0 14px}
+.more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s}
+.more.open{grid-template-rows:1fr}
+.more>div{overflow:hidden}
+.more ul{margin:0 0 14px;padding-left:20px;color:#c7d5f5;font-size:15px}
+.more li{margin-bottom:4px}
+.pc .row{margin-top:auto;padding-top:16px}
+.tl{border-left:2px solid var(--line);margin-left:6px}
+.tl .it{position:relative;padding:0 0 30px 28px}
+.tl .it::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 4px var(--bg)}
+section:nth-of-type(even) .tl .it::before{box-shadow:0 0 0 4px var(--bg2)}
+.it h3{font-size:19px}.it .m{color:var(--cyan);font-size:14px;margin:2px 0 8px}.it p{margin:0;color:var(--mu)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.cta{background:linear-gradient(135deg,#0f2150,#1d1450);border:1px solid var(--line);border-radius:22px;padding:48px;display:grid;grid-template-columns:1fr 1fr;gap:40px}
+form{display:grid;gap:12px}
+input,textarea{width:100%;background:rgba(6,11,26,.7);border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--tx);font:inherit}
+input:focus,textarea:focus{border-color:var(--cyan);outline:none}
+#fm{font-size:13px;color:var(--mu);margin:0}
+footer{padding:34px 0;border-top:1px solid var(--line);background:var(--bg)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;color:var(--mu);font-size:14px}
+footer .row{margin:0}
+@media(max-width:860px){.hero,.about,.two,.cta{grid-template-columns:1fr}.cta{padding:28px}.menu{display:block}nav ul{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg2);padding:16px 22px;border-bottom:1px solid var(--line)}nav ul.on{display:flex}section{padding:68px 0}#hero{padding-top:110px}.proj{grid-template-columns:1fr}}
+@media(max-width:420px){.about .cards{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="#hero">Ishan Gambhir</a>
+<button class="menu" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+<ul id="nl"><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#experience">Experience</a></li><li><a href="#education">Education</a></li><li><a href="#activities">Activities</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<section id="hero"><div class="wrap hero">
+<div>
+<h1>Hi, I'm <span class="grad">Ishan Gambhir.</span></h1>
+<p class="lead">Building intelligent solutions through Artificial Intelligence, Machine Learning and Software Development.</p>
+<p>I'm an Artificial Intelligence and Machine Learning student passionate about building practical technology solutions, exploring AI-powered applications and developing software that solves real-world problems.</p>
+<div class="row"><a class="btn pri" href="#projects">Explore My Projects</a><a class="btn" href="mailto:ishangambhir1@gmail.com">Contact Me</a>
+<a class="ico" href="https://github.com/IshanGambhir297" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.7 2.7 1.2 3.3.9.1-.7.4-1.2.7-1.5-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.300 5.700.4.4.8 1.100.8 2.200v3.200c0 .3.2.7.8.6A11.500 11.500 0 0 0 12 .5z"/></svg></a>
+<a class="ico" href="https://www.linkedin.com/in/ishan-gambhir-" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6c.6-1 1.9-1.9 3.900-1.900 4 0 4.800 2.600 4.800 6V21h-4v-5.100c0-1.300 0-3-1.900-3s-2.100 1.400-2.100 2.900V21h-4z"/></svg></a>
+<a class="ico" href="mailto:ishangambhir1@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 8L4.500 7.500v1.200L12 14l7.500-5.300V7.500z"/></svg></a></div>
+</div>
+<div class="code" aria-hidden="true">
+<div class="dots"><span></span><span></span><span></span></div>
+<svg id="net" viewBox="0 0 320 150"><g stroke="#3b82f6" stroke-opacity=".45" fill="none"><path d="M30 25L110 20M30 25L110 75M30 25L110 130M30 75L110 20M30 75L110 75M30 75L110 130M30 125L110 20M30 125L110 75M30 125L110 130M110 20L200 45M110 20L200 105M110 75L200 45M110 75L200 105M110 130L200 45M110 130L200 105M200 45L290 75M200 105L290 75"/></g><g fill="#0b1226" stroke="#22d3ee" stroke-width="2"><circle cx="30" cy="25" r="8"/><circle cx="30" cy="75" r="8"/><circle cx="30" cy="125" r="8"/><circle class="pulse" cx="110" cy="20" r="8"/><circle cx="110" cy="75" r="8"/><circle class="pulse" cx="110" cy="130" r="8"/><circle cx="200" cy="45" r="8" stroke="#8b5cf6"/><circle cx="200" cy="105" r="8" stroke="#8b5cf6"/><circle cx="290" cy="75" r="10" stroke="#3b82f6"/></g></svg>
+<i># detect.py</i><br><u>from</u> ultralytics <u>import</u> <b>YOLO</b><br>model = <b>YOLO</b>(<span style="color:#fbbf24">"best.pt"</span>)<br>results = model.<b>predict</b>(frame)<br><i># learning, building, shipping</i></div>
+</div></section>
+
+<section id="about"><div class="wrap"><h2>About me</h2><div class="about">
+<div><p>I'm currently pursuing B.Tech in Artificial Intelligence and Machine Learning at Manav Rachna University. I have a background in Computer Science Engineering and an interest in AI/ML, web development, computer vision and software engineering.</p><p style="color:var(--mu)">I enjoy working on practical projects, exploring new technologies and participating in technical events and hackathons. My goal is to continuously improve my technical skills and build meaningful technology solutions.</p></div>
+<div class="cards"><div class="card"><h3>Education</h3><p>B.Tech AI &amp; ML</p></div><div class="card"><h3>University</h3><p>Manav Rachna University</p></div><div class="card"><h3>Interests</h3><p>AI, ML, Computer Vision, Web Development</p></div><div class="card"><h3>Location</h3><p>Faridabad, Haryana, India</p></div></div></div></div></section>
+
+<section id="skills"><div class="wrap"><h2>Technical skills</h2><p class="sub">Tools and technologies I have used in coursework and projects.</p><div class="cards" id="sk"></div></div></section>
+
+<section id="projects"><div class="wrap"><h2>Featured projects</h2><p class="sub">Select a card's details button to see key features and the full technology stack.</p><div class="proj" id="pj"></div></div></section>
+
+<section id="experience"><div class="wrap"><h2>Experience</h2><div class="tl"><div class="it"><h3>Web Development Intern, SkillCraft Technology</h3><div class="m">1 July 2025 to 31 July 2025</div><p>Completed a Web Development Internship focused on practical website development tasks and building responsive web interfaces.</p><div class="tags"><span class="tag">Responsive navigation bar</span><span class="tag">Stopwatch web app</span><span class="tag">HTML, CSS, JavaScript</span><span class="tag">GitHub and deployment workflow</span></div></div></div></div></section>
+
+<section id="education"><div class="wrap"><h2>Education</h2><div class="tl">
+<div class="it"><h3>Manav Rachna University</h3><div class="m">2025 to present · Faridabad, Haryana</div><p>B.Tech in Artificial Intelligence &amp; Machine Learning</p></div>
+<div class="it"><h3>GD Goenka University</h3><div class="m">2022 to 2025</div><p>Diploma in Computer Science Engineering</p></div></div></div></section>
+
+<section id="activities"><div class="wrap"><h2>Achievements &amp; activities</h2><p class="sub">Technical events, workshops and hackathons I have taken part in.</p><div class="cards" id="ac"></div></div></section>
+
+<section id="contact"><div class="wrap"><div class="cta">
+<div><h2>Let's Build Something Amazing Together.</h2><p style="color:#b8c6e8">I'm always interested in learning, collaborating on innovative projects and exploring opportunities in AI and software development.</p>
+<div class="row"><a class="btn pri" href="mailto:ishangambhir1@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/ishan-gambhir-" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/IshanGambhir297" target="_blank" rel="noopener">GitHub</a></div>
+<p style="margin-top:18px;font-size:14px;color:#b8c6e8">ishangambhir1@gmail.com</p></div>
+<form id="cf"><input name="n" placeholder="Your name" required aria-label="Your name"><input name="e" type="email" placeholder="Your email" required aria-label="Your email"><textarea name="m" rows="4" placeholder="Your message" required aria-label="Your message"></textarea><button class="btn pri" type="submit">Send message</button><p id="fm" role="status">Sending opens your email app with the message filled in.</p></form>
+</div></div></section>
+
+<footer><div class="wrap"><span>Designed &amp; Built by Ishan Gambhir</span><div class="row">
+<a class="ico" href="https://github.com/IshanGambhir297" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.7 2.7 1.2 3.3.9.1-.7.4-1.2.7-1.5-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg></a>
+<a class="ico" href="https://www.linkedin.com/in/ishan-gambhir-" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6c.6-1 1.9-1.9 3.9-1.9 4 0 4.8 2.6 4.8 6V21h-4v-5.1c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21h-4z"/></svg></a>
+<a class="ico" href="mailto:ishangambhir1@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 8L4.5 7.5v1.2L12 14l7.5-5.3V7.5z"/></svg></a></div></div></footer>
+
+<script>
+const SK=[["Programming",["Python","Java","JavaScript","SQL"]],["Web Development",["HTML","CSS","JavaScript","React (learning)"]],["AI & Machine Learning",["Machine Learning","Computer Vision","YOLO","OpenCV","Model Training","Data Preprocessing"]],["Tools & Technologies",["Git and GitHub","VS Code","Google Colab","Android Studio","Flask","Firebase"]]];
+document.getElementById("sk").innerHTML=SK.map(([t,l])=>`<div class="card"><h3>${t}</h3><div class="tags">${l.map(x=>`<span class="tag">${x}</span>`).join("")}</div></div>`).join("");
+const AC=["Microsoft AI & Entrepreneurship Event","TFUG Ghaziabad Buildathon","KWALA Web3 Hackathon","IEEE MRU Git and GitHub Workshop","Xebia Gurgaon Industrial Visit"];
+document.getElementById("ac").innerHTML=AC.map(a=>`<div class="card"><h3>${a}</h3></div>`).join("");
+const P=[
+{n:"LegalMetro Verify",c:"AI / Computer Vision / Full-Stack Development",s:"Implemented Prototype / Academic Project",f:1,d:"An online verification and digital certification platform for weighing and measuring instruments. The platform helps traders register instruments, request verification and obtain digitally signed certificates.",k:["AI-assisted OCR for reading instrument displays","Seal image comparison using ORB and SSIM","Digital certificates with Ed25519 signatures","QR-based public certificate verification","SHA-256 hash-chained audit logs","Role-based access for traders, inspectors and administrators","Expiry tracking and admin dashboard"],t:["React","TypeScript","Vite","Python","FastAPI","SQLAlchemy","SQLite","PostgreSQL","OpenCV","EasyOCR"]},
+{n:"SecureVault",c:"Cybersecurity / Network Security / Cryptography",s:"Academic Project / In Progress",d:"A secure password management system designed to store and manage user credentials using encryption and cryptographic techniques.",k:["Secure user registration and authentication","AES encryption for sensitive stored credentials","Password hashing and salting","Secure password vault","Random strong password generator","Add, update, view and delete saved credentials"],t:["Python","Flask","HTML","CSS","JavaScript","SQLite","AES Encryption","Password Hashing"]},
+{n:"AgriConnect",c:"AgriTech / Full-Stack Development",s:"Live Demo Available",d:"An agricultural marketplace connecting farmers, wholesalers and consumers. Farmers can list their crops before harvest, allowing wholesalers to place bids and helping farmers discover better selling opportunities.",k:["Farmer product listings","Advance crop listing","Wholesaler bidding system","Consumer marketplace","Admin management"],t:["Full-Stack Web App"],demo:"https://zypher-agriconnect-02.vercel.app/login"},
+{n:"NovaAgro AI",c:"Artificial Intelligence / Machine Learning / Agriculture",s:"Academic Project",d:"An AI-powered crop recommendation project that uses agricultural inputs such as location, season and soil-related information to recommend suitable crops.",k:["Machine learning-based recommendations","Agricultural data preprocessing","Model development using Python and Google Colab"],t:["Python","Machine Learning","Google Colab"]},
+{n:"RoadPulse",c:"Computer Vision / AI",s:"Academic Project",d:"A pothole detection project that explores computer vision and object detection techniques to identify road potholes using an AI-based model.",k:["YOLO-based object detection","Python and Flask API","Computer vision applications"],t:["YOLO","Python","Flask","OpenCV"]},
+{n:"MentalCare / Mindful AI",c:"AI-Powered Application",s:"Concept",d:"An AI-powered mental wellness application concept designed to provide an interactive and supportive digital experience.",k:["AI-powered interaction","Gemini API integration","Firebase-based development"],t:["Gemini API","Firebase"]}];
+document.getElementById("pj").innerHTML=P.map((p,i)=>`<article class="pc${p.f?" feat":""}"><div class="cat">${p.c}</div><h3>${p.n}</h3><span class="st">${p.s}</span><p>${p.d}</p><div class="more" id="m${i}"><div><ul>${p.k.map(x=>`<li>${x}</li>`).join("")}</ul></div></div><div class="tags" style="margin:0 0 4px">${p.t.map(x=>`<span class="tag">${x}</span>`).join("")}</div><div class="row">${p.demo?`<a class="btn pri sm" href="${p.demo}" target="_blank" rel="noopener">Live demo</a>`:""}<button class="btn sm" data-i="${i}" aria-expanded="false" aria-controls="m${i}">Project details</button></div></article>`).join("");
+document.getElementById("pj").addEventListener("click",e=>{const b=e.target.closest("button[data-i]");if(!b)return;const m=document.getElementById("m"+b.dataset.i),o=m.classList.toggle("open");b.setAttribute("aria-expanded",o);b.textContent=o?"Hide details":"Project details"});
+const mb=document.querySelector(".menu"),nl=document.getElementById("nl");
+mb.onclick=()=>{const o=nl.classList.toggle("on");mb.setAttribute("aria-expanded",o)};
+nl.onclick=e=>{if(e.target.tagName==="A"){nl.classList.remove("on");mb.setAttribute("aria-expanded","false")}};
+document.getElementById("cf").onsubmit=e=>{e.preventDefault();const f=e.target,b=encodeURIComponent(f.m.value+"\n\nFrom: "+f.n.value+" ("+f.e.value+")");location.href="mailto:ishangambhir1@gmail.com?subject="+encodeURIComponent("Portfolio message from "+f.n.value)+"&body="+b;document.getElementById("fm").textContent="Opening your email app. If nothing opens, write to ishangambhir1@gmail.com."};
+</script>
+</body>
+</html>
